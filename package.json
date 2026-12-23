@@ -1,8 +1,7 @@
 {
-  "name": "agent-city-online-server",
-  "version": "2.0.0",
+  "name": "tonny",
+  "version": "2.1.0",
   "private": true,
-  "type": "module",
-  "scripts": {"start": "node server.js"},
-  "dependencies": {"ws": "^8.18.0"}
+  "scripts": {"deploy": "wrangler deploy"},
+  "devDependencies": {"wrangler": "^4"}
 }
